@@ -63,6 +63,7 @@ disease-prediction/
 │   └── index.html              ← Premium dark-mode Web UI
 │
 ├── app.py                      ← Flask web server
+├── run.bat                     ← ✅ One-click launcher (Windows)
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -71,6 +72,14 @@ disease-prediction/
 ---
 
 ## 🚀 Getting Started
+
+### ⚡ Quick Start (Windows — One Click!)
+> **The easiest way to run the project on Windows:**
+> 1. Clone the repository (see Step 1 below)
+> 2. Simply **double-click `run.bat`** in the project folder
+> 3. Open **http://127.0.0.1:5000** in your browser
+
+---
 
 ### 1. Clone the Repository
 ```bash
